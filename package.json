@@ -1,0 +1,19 @@
+{
+  "name": "herdsman-game",
+  "version": "1.0.0",
+  "description": "2D Herdsman Mini-Game Prototype",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "npx http-server . -p 3000"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "http-server": "^14.1.1"
+  },
+  "dependencies": {
+    "pixi.js": "^7.3.0"
+  }
+}

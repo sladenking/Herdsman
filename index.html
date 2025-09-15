@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Herdsman Game</title>
+    <script src="dist/pixi.min.js"></script>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background-color: #2c3e50;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        #gameContainer {
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+
+        #gameContainer canvas {
+            display: block;
+        }
+        
+        #instructions {
+            color: #bdc3c7;
+            margin-top: 15px;
+            text-align: center;
+            max-width: 600px;
+            line-height: 1.6;
+        }
+        
+        #instructions h3 {
+            color: #ecf0f1;
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+        
+        #instructions p {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+    <div id="gameContainer"></div>
+    <div id="instructions">
+        <h3>How to Play:</h3>
+        <p>• <strong>Mouse:</strong> Click on the game field to move the hero</p>
+        <p>• <strong>Spacebar:</strong> Pause/Resume game</p>
+        <p>• <strong>R key:</strong> Reset game</p>
+        <br>
+        <p>Collect animals (white circles) and bring them to the yard (yellow area).</p>
+        <p>Maximum 5 animals can follow the hero at once.</p>
+    </div>
+    <script type="module" src="dist/index.js"></script>
+</body>
+</html>
